@@ -143,7 +143,18 @@ function header(t, lang, page) {
   const other = lang === 'pt' ? 'en' : 'pt';
   const h = page === 'home' ? '' : ROUTES[lang].home;
   const links = ['platform', 'applications', 'biosensing', 'services', 'team', 'funding', 'contact'];
-  return `<a class="skip" href="#main">${t.nav.skip}</a>
+  const n = t.news || {};
+  const nLink = n.link && n.link.startsWith('#') ? `${h}${n.link}` : (n.link || '');
+  const nId = [...String(n.text || '')].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7).toString(36);
+  const newsBar = n.show && n.text ? `
+<div class="news-bar" data-news-id="${nId}" role="region" aria-label="${esc(n.label)}">
+  <div class="container news-inner">
+    <span class="news-tag">${n.label}</span>
+    <p class="news-text">${n.text}${nLink ? ` <a href="${esc(nLink)}">${n.linkText} <span aria-hidden="true">→</span></a>` : ''}</p>
+    <button type="button" class="news-close" aria-label="${esc(n.close)}">×</button>
+  </div>
+</div>` : '';
+  return `<a class="skip" href="#main">${t.nav.skip}</a>${newsBar}
 <header class="site-header" id="top">
   <nav class="nav container" aria-label="${lang === 'pt' ? 'Navegação principal' : 'Main navigation'}">
     <a href="${ROUTES[lang].home}" class="logo" aria-label="Knotide Bio">
@@ -416,6 +427,12 @@ ${header(t, lang, 'home')}
       </div>
       <ul class="funding-list">${t.funding.list.map((x) => `<li>${x}</li>`).join('')}</ul>
     </div>
+    ${t.funding.support && t.funding.support.items.length ? `<div class="support reveal" id="support">
+      <p class="label">${t.funding.support.label}</p>
+      <div class="support-grid">
+        ${t.funding.support.items.map((s) => `<article class="support-card"><span class="support-prog">${s.programme}</span><h3>${s.title}</h3><p>${s.text}</p></article>`).join('\n        ')}
+      </div>
+    </div>` : ''}
     <div class="calls reveal">
       <div class="calls-head"><p class="label">${t.funding.calls.label}</p><p class="calls-note">${t.funding.calls.note}</p><a href="#contact" class="btn btn-primary btn-sm calls-cta" data-enquiry="${esc(t.form.enquiryTypes[4])}">${t.funding.calls.cta}</a></div>
       <div class="calls-ticker" aria-label="${esc(t.funding.calls.label)}">
@@ -482,6 +499,7 @@ ${footer(t, lang)}
 ${widgets(t, lang)}
 <div class="cursor-light" aria-hidden="true"><span class="cursor-halo"></span><span class="cursor-dot"></span></div>
 <script src="/assets/js/site.js?v=${VERSION}" defer></script>
+${S.christmasTheme ? `<script src="/assets/js/seasonal.js?v=${VERSION}" defer></script>` : ''}
 </body>
 </html>`;
 }

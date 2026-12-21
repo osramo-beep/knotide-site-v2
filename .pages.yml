@@ -30,6 +30,28 @@ content:
           - name: "ogDescription"
             label: "ogDescription"
             type: text
+      - name: "news"
+        label: "Barra de novidades (topo da página)"
+        type: object
+        fields:
+          - name: "show"
+            label: "show"
+            type: boolean
+          - name: "label"
+            label: "label"
+            type: string
+          - name: "text"
+            label: "text"
+            type: text
+          - name: "linkText"
+            label: "linkText"
+            type: string
+          - name: "link"
+            label: "link"
+            type: string
+          - name: "close"
+            label: "close"
+            type: string
       - name: "nav"
         label: "Menu de navegação"
         type: object
@@ -138,6 +160,68 @@ content:
           - name: "imageAlt"
             label: "imageAlt"
             type: string
+          - name: "data"
+            label: "data"
+            type: object
+            fields:
+              - name: "label"
+                label: "label"
+                type: string
+              - name: "lossValue"
+                label: "lossValue"
+                type: string
+              - name: "lossPrefix"
+                label: "lossPrefix"
+                type: string
+              - name: "lossUnit"
+                label: "lossUnit"
+                type: string
+              - name: "lossText"
+                label: "lossText"
+                type: text
+              - name: "mortTitle"
+                label: "mortTitle"
+                type: string
+              - name: "mortMarkers"
+                label: "mortMarkers"
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{day}"
+                fields:
+                  - name: "day"
+                    label: "day"
+                    type: string
+                  - name: "text"
+                    label: "text"
+                    type: string
+              - name: "f2fTitle"
+                label: "f2fTitle"
+                type: string
+              - name: "f2fBars"
+                label: "f2fBars"
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{year}"
+                fields:
+                  - name: "year"
+                    label: "year"
+                    type: string
+                  - name: "value"
+                    label: "value"
+                    type: string
+                  - name: "note"
+                    label: "note"
+                    type: string
+              - name: "sources"
+                label: "sources"
+                type: text
+              - name: "mortText"
+                label: "mortText"
+                type: text
       - name: "platform"
         label: "Plataforma"
         type: object
@@ -289,6 +373,22 @@ content:
           - name: "figCaption"
             label: "figCaption"
             type: text
+          - name: "compare"
+            label: "compare"
+            type: object
+            fields:
+              - name: "hint"
+                label: "hint"
+                type: string
+              - name: "a"
+                label: "a"
+                type: string
+              - name: "b"
+                label: "b"
+                type: string
+              - name: "aria"
+                label: "aria"
+                type: text
       - name: "biosensing"
         label: "Biossensores"
         type: object
@@ -414,6 +514,60 @@ content:
             label: "list"
             type: string
             list: true
+          - name: "support"
+            label: "support"
+            type: object
+            fields:
+              - name: "label"
+                label: "label"
+                type: string
+              - name: "items"
+                label: "items"
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{title}"
+                fields:
+                  - name: "title"
+                    label: "title"
+                    type: string
+                  - name: "programme"
+                    label: "programme"
+                    type: string
+                  - name: "text"
+                    label: "text"
+                    type: text
+          - name: "calls"
+            label: "calls"
+            type: object
+            fields:
+              - name: "label"
+                label: "label"
+                type: string
+              - name: "note"
+                label: "note"
+                type: text
+              - name: "items"
+                label: "items"
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{programme}"
+                fields:
+                  - name: "programme"
+                    label: "programme"
+                    type: string
+                  - name: "name"
+                    label: "name"
+                    type: string
+                  - name: "url"
+                    label: "url"
+                    type: string
+              - name: "cta"
+                label: "cta"
+                type: string
       - name: "contact"
         label: "Contacto"
         type: object
@@ -565,6 +719,12 @@ content:
             list: true
           - name: "chatDisclaimer"
             label: "chatDisclaimer"
+            type: text
+          - name: "chatStatus"
+            label: "chatStatus"
+            type: string
+          - name: "chatTalk"
+            label: "chatTalk"
             type: string
       - name: "privacyPage"
         label: "Política de Privacidade"
@@ -628,6 +788,28 @@ content:
           - name: "ogDescription"
             label: "ogDescription"
             type: text
+      - name: "news"
+        label: "Barra de novidades (topo da página)"
+        type: object
+        fields:
+          - name: "show"
+            label: "show"
+            type: boolean
+          - name: "label"
+            label: "label"
+            type: string
+          - name: "text"
+            label: "text"
+            type: text
+          - name: "linkText"
+            label: "linkText"
+            type: string
+          - name: "link"
+            label: "link"
+            type: string
+          - name: "close"
+            label: "close"
+            type: string
       - name: "nav"
         label: "Menu de navegação"
         type: object
@@ -736,6 +918,68 @@ content:
           - name: "imageAlt"
             label: "imageAlt"
             type: string
+          - name: "data"
+            label: "data"
+            type: object
+            fields:
+              - name: "label"
+                label: "label"
+                type: string
+              - name: "lossValue"
+                label: "lossValue"
+                type: string
+              - name: "lossPrefix"
+                label: "lossPrefix"
+                type: string
+              - name: "lossUnit"
+                label: "lossUnit"
+                type: string
+              - name: "lossText"
+                label: "lossText"
+                type: text
+              - name: "mortTitle"
+                label: "mortTitle"
+                type: string
+              - name: "mortMarkers"
+                label: "mortMarkers"
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{day}"
+                fields:
+                  - name: "day"
+                    label: "day"
+                    type: string
+                  - name: "text"
+                    label: "text"
+                    type: string
+              - name: "f2fTitle"
+                label: "f2fTitle"
+                type: string
+              - name: "f2fBars"
+                label: "f2fBars"
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{year}"
+                fields:
+                  - name: "year"
+                    label: "year"
+                    type: string
+                  - name: "value"
+                    label: "value"
+                    type: string
+                  - name: "note"
+                    label: "note"
+                    type: string
+              - name: "sources"
+                label: "sources"
+                type: text
+              - name: "mortText"
+                label: "mortText"
+                type: text
       - name: "platform"
         label: "Plataforma"
         type: object
@@ -887,6 +1131,22 @@ content:
           - name: "figCaption"
             label: "figCaption"
             type: text
+          - name: "compare"
+            label: "compare"
+            type: object
+            fields:
+              - name: "hint"
+                label: "hint"
+                type: string
+              - name: "a"
+                label: "a"
+                type: string
+              - name: "b"
+                label: "b"
+                type: string
+              - name: "aria"
+                label: "aria"
+                type: text
       - name: "biosensing"
         label: "Biossensores"
         type: object
@@ -1012,6 +1272,60 @@ content:
             label: "list"
             type: string
             list: true
+          - name: "support"
+            label: "support"
+            type: object
+            fields:
+              - name: "label"
+                label: "label"
+                type: string
+              - name: "items"
+                label: "items"
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{title}"
+                fields:
+                  - name: "title"
+                    label: "title"
+                    type: string
+                  - name: "programme"
+                    label: "programme"
+                    type: string
+                  - name: "text"
+                    label: "text"
+                    type: text
+          - name: "calls"
+            label: "calls"
+            type: object
+            fields:
+              - name: "label"
+                label: "label"
+                type: string
+              - name: "note"
+                label: "note"
+                type: text
+              - name: "items"
+                label: "items"
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{programme}"
+                fields:
+                  - name: "programme"
+                    label: "programme"
+                    type: string
+                  - name: "name"
+                    label: "name"
+                    type: string
+                  - name: "url"
+                    label: "url"
+                    type: string
+              - name: "cta"
+                label: "cta"
+                type: string
       - name: "contact"
         label: "Contacto"
         type: object
@@ -1163,6 +1477,12 @@ content:
             list: true
           - name: "chatDisclaimer"
             label: "chatDisclaimer"
+            type: text
+          - name: "chatStatus"
+            label: "chatStatus"
+            type: string
+          - name: "chatTalk"
+            label: "chatTalk"
             type: string
       - name: "privacyPage"
         label: "Política de Privacidade"
@@ -1232,6 +1552,9 @@ content:
         type: string
       - name: "showChatAssistant"
         label: "Mostrar assistente de perguntas"
+        type: boolean
+      - name: "christmasTheme"
+        label: "Decoração de Natal (neve e árvore; só aparece entre 1 dez e 6 jan)"
         type: boolean
       - name: "mapQuery"
         label: "Morada usada no mapa"

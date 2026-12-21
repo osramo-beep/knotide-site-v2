@@ -6,6 +6,14 @@
     "ogTitle": "Knotide Bio | Bioactive small proteins for animal health",
     "ogDescription": "Bioactive small proteins engineered for animal health, nutrition and welfare, across aquaculture, poultry, swine, ruminants and pets."
   },
+  "news": {
+    "show": true,
+    "label": "News",
+    "text": "AI-driven protein design on the Deucalion supercomputer, supported by FCT's InovIA initiative.",
+    "linkText": "Learn more",
+    "link": "#support",
+    "close": "Dismiss notice"
+  },
   "nav": {
     "platform": "Platform",
     "applications": "Applications",
@@ -316,6 +324,16 @@
       "Horizon Europe",
       "Consortium and co-funded R&D"
     ],
+    "support": {
+      "label": "Current support",
+      "items": [
+        {
+          "title": "AI-driven protein design on the Deucalion supercomputer",
+          "programme": "FCT · InovIA",
+          "text": "Knotide Bio has access to advanced computing resources on Deucalion through FCT's InovIA initiative (project 2026.00094.INOVIA.KNOTIDEBIO)."
+        }
+      ]
+    },
     "calls": {
       "label": "Calls of interest",
       "note": "Calls Knotide Bio is interested in taking part in. If your organisation is also looking at any of these calls, get in touch: we are looking for partners to build strong consortia.",

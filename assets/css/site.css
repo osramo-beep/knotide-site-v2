@@ -604,3 +604,24 @@ section { position: relative; padding: clamp(72px, 10vw, 128px) 0; }
 @media (max-width: 640px) { .band-dna .dna-glow img { object-position: 22% center; } }
 .band-pipette figcaption { max-width: 38%; }
 @media (max-width: 640px) { .band-pipette figcaption { max-width: 60%; } }
+
+/* ---------- Barra de novidades (topo) ---------- */
+.news-bar { position: relative; z-index: 51; background: var(--abyss); color: #C9D6E6; border-bottom: 1px solid rgba(34, 211, 238, .18); font: 400 .88rem/1.45 var(--body); }
+.news-inner { display: flex; align-items: center; gap: 14px; min-height: 44px; padding-top: 8px; padding-bottom: 8px; }
+.news-tag { flex: none; font: 600 .7rem/1 var(--head); letter-spacing: .12em; text-transform: uppercase; color: var(--ink); background: var(--grad); padding: 6px 10px; border-radius: 999px; }
+.news-text { margin: 0; flex: 1; }
+.news-text a { color: var(--cyan); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.news-text a:hover, .news-text a:focus-visible { text-decoration: underline; }
+.news-close { flex: none; width: 32px; height: 32px; border: 0; border-radius: 50%; background: transparent; color: #9FB2CC; font-size: 1.3rem; line-height: 1; cursor: pointer; }
+.news-close:hover, .news-close:focus-visible { background: rgba(255, 255, 255, .08); color: #fff; }
+.news-bar.is-closed { display: none; }
+@media (max-width: 600px) { .news-inner { align-items: flex-start; gap: 8px; min-height: 0; font-size: .82rem; } .news-tag { display: none; } .news-close { margin: -4px -6px -4px 0; } }
+
+/* ---------- Financiamento: apoios em curso ---------- */
+.support { margin-top: clamp(28px, 4vw, 44px); scroll-margin-top: 28px; }
+.support-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.support-card { max-width: 760px; position: relative; padding: 22px 24px 22px 28px; border-radius: var(--radius); background: #fff; border: 1px solid var(--mist); box-shadow: 0 24px 50px -40px rgba(11, 20, 36, .45); overflow: hidden; }
+.support-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--grad); }
+.support-prog { display: block; font: 600 .74rem/1.2 var(--head); letter-spacing: .1em; text-transform: uppercase; color: #0E7490; margin-bottom: 8px; }
+.support-card h3 { font-size: 1.1rem; margin: 0 0 8px; color: var(--ink); }
+.support-card p { margin: 0; font-size: .95rem; color: var(--slate); }

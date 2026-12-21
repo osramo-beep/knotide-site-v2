@@ -436,3 +436,16 @@
     log.addEventListener('click', function (e) { if (e.target.tagName === 'A' && e.target.getAttribute('href').charAt(0) === '#') setOpen(false); });
   })();
 })();
+
+/* ---------- Barra de novidades: botão de fechar (lembrado só nesta sessão) ---------- */
+(function () {
+  var bar = document.querySelector('.news-bar');
+  if (!bar) return;
+  var key = 'kb-news-closed-' + bar.getAttribute('data-news-id');
+  try { if (sessionStorage.getItem(key)) bar.classList.add('is-closed'); } catch (e) {}
+  var btn = bar.querySelector('.news-close');
+  if (btn) btn.addEventListener('click', function () {
+    bar.classList.add('is-closed');
+    try { sessionStorage.setItem(key, '1'); } catch (e) {}
+  });
+})();
