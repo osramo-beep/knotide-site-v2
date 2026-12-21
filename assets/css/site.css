@@ -619,8 +619,8 @@ section { position: relative; padding: clamp(72px, 10vw, 128px) 0; }
 
 /* ---------- Financiamento: apoios em curso ---------- */
 .support { margin-top: clamp(28px, 4vw, 44px); scroll-margin-top: 28px; }
-.support-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
-.support-card { max-width: 760px; position: relative; padding: 22px 24px 22px 28px; border-radius: var(--radius); background: #fff; border: 1px solid var(--mist); box-shadow: 0 24px 50px -40px rgba(11, 20, 36, .45); overflow: hidden; }
+.support-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+.support-card { position: relative; padding: clamp(22px, 3vw, 32px) clamp(28px, 5vw, 56px); border-radius: 28px; background: #fff; border: 1px solid var(--mist); box-shadow: 0 24px 50px -40px rgba(11, 20, 36, .45); overflow: hidden; }
 .support-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--grad); }
 .support-prog { display: block; font: 600 .85rem/1.2 var(--head); letter-spacing: .02em; color: #0E7490; margin-bottom: 8px; }
 .support-card h3 { font-size: 1.1rem; margin: 0 0 8px; color: var(--ink); }
