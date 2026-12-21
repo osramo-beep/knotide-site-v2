@@ -8,7 +8,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const en = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/en.json'), 'utf8'));
 
 const SECTION_LABELS = {
-  lang: 'Código de idioma (não alterar)', meta: 'SEO (título e descrição)', nav: 'Menu de navegação', hero: 'Topo da página (hero)',
+  lang: 'Código de idioma (não alterar)', meta: 'SEO (título e descrição)', news: 'Barra de novidades (topo da página)', nav: 'Menu de navegação', hero: 'Topo da página (hero)',
   stats: 'Indicadores do topo', photoBand: 'Faixa de foto (pipetagem)', challenge: 'Ponto de partida', platform: 'Plataforma',
   viewer: 'Visualizador da molécula', dnaBand: 'Faixa de foto (ADN)', applications: 'Aplicações', biosensing: 'Biossensores',
   services: 'Serviços', team: 'Equipa', funding: 'Financiamento', contact: 'Contacto', form: 'Formulário de contacto',
@@ -53,6 +53,7 @@ const SETTINGS_LABELS = {
   siteUrl: 'Endereço do site', companyName: 'Nome legal', nipc: 'NIPC', email: 'Email público',
   addressLine1: 'Morada (linha 1)', addressLine2: 'Morada (linha 2)', formEndpoint: 'Endereço Formspree do formulário',
   whatsappNumber: 'Número WhatsApp (com indicativo, ex. 351912345678; vazio esconde o botão)', showChatAssistant: 'Mostrar assistente de perguntas',
+  christmasTheme: 'Decoração de Natal (neve e árvore; só aparece entre 1 dez e 6 jan)',
   mapQuery: 'Morada usada no mapa', cloudflareAnalyticsToken: 'Token Cloudflare Web Analytics', googleSiteVerification: 'Código de verificação Google',
 };
 let settingsYml = `  - name: settings\n    label: "Definições gerais (email, formulário, WhatsApp)"\n    type: file\n    path: content/settings.json\n    format: json\n    fields:\n`;

@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '15 0 1 1 *'   # 1 de janeiro: volta a gerar o site para atualizar o ano no rodapé
 
 permissions:
   contents: read

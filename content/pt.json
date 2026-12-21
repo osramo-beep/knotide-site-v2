@@ -6,6 +6,14 @@
     "ogTitle": "Knotide Bio | Pequenas proteínas bioativas para a saúde animal",
     "ogDescription": "Pequenas proteínas bioativas desenhadas para a saúde, a nutrição e o bem-estar animal, na aquacultura, aves, suínos, ruminantes e animais de companhia."
   },
+  "news": {
+    "show": true,
+    "label": "Novidade",
+    "text": "Design de proteínas com IA no supercomputador Deucalion, com o apoio da iniciativa InovIA da FCT.",
+    "linkText": "Saber mais",
+    "link": "#support",
+    "close": "Fechar aviso"
+  },
   "nav": {
     "platform": "Plataforma",
     "applications": "Aplicações",
@@ -316,6 +324,16 @@
       "Horizonte Europa",
       "I&D em consórcio e cofinanciada"
     ],
+    "support": {
+      "label": "Apoios em curso",
+      "items": [
+        {
+          "title": "Design de proteínas com IA no supercomputador Deucalion",
+          "programme": "FCT · InovIA",
+          "text": "A Knotide Bio tem acesso a recursos de computação avançada no Deucalion, através da iniciativa InovIA da FCT (projeto 2026.00094.INOVIA.KNOTIDEBIO)."
+        }
+      ]
+    },
     "calls": {
       "label": "Concursos de interesse",
       "note": "Concursos em que a Knotide Bio tem interesse em participar. Se a sua organização também está a olhar para algum destes concursos, fale connosco: procuramos parceiros para construir consórcios fortes.",
