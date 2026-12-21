@@ -625,3 +625,6 @@ section { position: relative; padding: clamp(72px, 10vw, 128px) 0; }
 .support-prog { display: block; font: 600 .85rem/1.2 var(--head); letter-spacing: .02em; color: #0E7490; margin-bottom: 8px; }
 .support-card h3 { font-size: 1.1rem; margin: 0 0 8px; color: var(--ink); }
 .support-card p { margin: 0; font-size: .95rem; color: var(--slate); }
+.support-card p { max-width: none; font-size: .9rem; }
+.support-card { padding-right: clamp(24px, 3vw, 32px); }
+.support-ref { font-size: .8em; letter-spacing: .01em; white-space: nowrap; }

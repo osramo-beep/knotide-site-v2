@@ -330,7 +330,7 @@
         {
           "title": "AI-driven protein design on the Deucalion supercomputer",
           "programme": "FCT · InovIA",
-          "text": "Knotide Bio has access to advanced computing resources on Deucalion through FCT's InovIA initiative (project 2026.00094.INOVIA.KNOTIDEBIO)."
+          "text": "Knotide Bio has access to advanced computing resources on Deucalion through FCT's InovIA initiative <span class=\"support-ref\">(project 2026.00094.INOVIA.KNOTIDEBIO)</span>."
         }
       ]
     },
